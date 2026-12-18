@@ -1,8 +1,6 @@
-<img src="assets/identity.svg" alt="Nikhil Vijapur — Founder, software and AI" width="100%" />
+<img src="assets/identity.svg" alt="Nikhil Vijapur — Software, applied AI and product" width="100%" />
 
-Building **[ColdCraft AI](https://coldcraftapp.com)**, an AI-powered outreach product.
-
-My work spans software systems, applied AI and product development.
+I build software systems and explore applied AI with a product-focused approach.
 
 ### Selected work
 
