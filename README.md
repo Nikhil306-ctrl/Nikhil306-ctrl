@@ -1,13 +1,13 @@
-## Nikhil Vijapur
+<img src="assets/identity.svg" alt="Nikhil Vijapur — Founder, software and AI" width="100%" />
 
-Founder of **[ColdCraft AI](https://coldcraftapp.com)**. Working at the intersection of software, AI and product.
+Building **[ColdCraft AI](https://coldcraftapp.com)**, an AI-powered outreach product.
+
+My work spans software systems, applied AI and product development.
 
 ### Selected work
 
-- [NEXUS-5G](https://github.com/Nikhil306-ctrl/5G-Handover-Optimization) — Network simulation and optimization.
-- [RouteSync](https://github.com/Nikhil306-ctrl/RouteSync) — Intelligent delivery management.
-- [ReconstructAI](https://github.com/Nikhil306-ctrl/ReconstructAI-Image-Inpainting) — Image reconstruction research.
-- [MeteorNet](https://github.com/Nikhil306-ctrl/-MeteorNet-Real-Time-Meteor-Detection) — Computer vision for meteor detection.
-- [us](https://github.com/us-justus/us) — Co-developed software product.
+**Engineering**  
+[RouteSync](https://github.com/Nikhil306-ctrl/RouteSync) · [us](https://github.com/us-justus/us)
 
-KLE Tech · Computer Science · Belagavi, India.
+**Research & applied AI**  
+[NEXUS-5G](https://github.com/Nikhil306-ctrl/5G-Handover-Optimization) · [ReconstructAI](https://github.com/Nikhil306-ctrl/ReconstructAI-Image-Inpainting) · [MeteorNet](https://github.com/Nikhil306-ctrl/-MeteorNet-Real-Time-Meteor-Detection)
