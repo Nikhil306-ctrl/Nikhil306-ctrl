@@ -1,8 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
-<title id="title">Nikhil Vijapur | Engineering and product</title><desc id="desc">Computer Science, applied AI, software systems, and entrepreneurship.</desc>
-<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101824"/><stop offset="1" stop-color="#182d3b"/></linearGradient><linearGradient id="accent"><stop stop-color="#4ed6c7"/><stop offset="1" stop-color="#7ea9f7"/></linearGradient><pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#7ea9c8" stroke-opacity=".11"/></pattern></defs>
-<rect width="1200" height="280" rx="22" fill="url(#bg)"/><rect width="1200" height="280" rx="22" fill="url(#grid)"/>
-<g fill="none" stroke="#75c8d6" stroke-opacity=".45" stroke-width="2"><path d="M825 62h85l80 77h110M825 215h85l80-76M910 62v153M990 139l110 76M990 139l110-77"/></g>
-<g fill="#a9dedf"><circle cx="825" cy="62" r="4"/><circle cx="825" cy="215" r="4"/><circle cx="910" cy="62" r="5"/><circle cx="910" cy="215" r="5"/><circle cx="990" cy="139" r="9" fill="#4ed6c7"/><circle cx="1100" cy="62" r="5"/><circle cx="1100" cy="139" r="5"/><circle cx="1100" cy="215" r="5"/></g>
-<rect x="55" y="55" width="74" height="5" rx="2.5" fill="url(#accent)"/>
-<g font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif"><text x="55" y="93" fill="#9cb6ca" font-size="17" letter-spacing="3" font-weight="600">ENGINEERING · AI · PRODUCT</text><text x="52" y="160" fill="#f3f7fa" font-weight="700" font-size="56">Nikhil Vijapur</text><text x="55" y="208" fill="#d2e5ef" font-size="22">B.E. CSE · KLE Tech · Class of 2028</text><text x="55" y="241" fill="#89b6c6" font-size="16">Belagavi, India</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="268" viewBox="0 0 1200 268" role="img" aria-labelledby="title desc">
+<title id="title">Nikhil Vijapur</title><desc id="desc">Software systems, applied AI and product. KLE Tech, Class of 2028.</desc>
+<rect width="1200" height="268" rx="15" fill="#1b1c1b"/>
+<path d="M905 0h295v268H905z" fill="#222522"/>
+<g fill="none" stroke="#8a9a84" stroke-width="1.5" opacity=".44">
+<path d="M985 26h120v216H985z"/><path d="M1004 45h82v178h-82z"/><path d="M1023 64h44v140h-44z"/>
+<path d="M930 134h230M1045 5v258" stroke-dasharray="3 9"/>
+</g>
+<circle cx="1045" cy="134" r="48" fill="#1b1c1b" stroke="#d4bd94" stroke-width="1.5"/>
+<text x="1045" y="145" text-anchor="middle" font-family="Georgia,serif" font-size="29" fill="#e7d7ba">NV</text>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="57" y="56" font-size="18" font-weight="600" letter-spacing="3.4" fill="#d4bd94">SOFTWARE  /  APPLIED AI  /  PRODUCT</text>
+<text x="54" y="147" font-family="Georgia,'Times New Roman',serif" font-size="78" font-weight="400" fill="#f4f0e8">Nikhil Vijapur.</text>
+<path d="M58 178h755" stroke="#6c7368" stroke-width="1"/>
+<text x="58" y="217" font-size="23" fill="#c8cdc4">Founder · Computer Science, KLE Tech ’28</text>
+</g></svg>
